@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="container">
+        <div class="todo-app">
+            <header>
+                <h1><i class="fas fa-check-double"></i> My Tasks</h1>
+                <p class="subtitle">Stay organized, stay productive</p>
+            </header>
+
+            <!-- Input Section -->
+            <div class="input-section">
+                <form id="todo-form">
+                    <div class="input-wrapper">
+                        <input 
+                            type="text" 
+                            id="todo-input" 
+                            placeholder="Add a new task..."
+                            autocomplete="off"
+                        >
+                        <button type="submit" id="add-btn">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+
+            <!-- Task List -->
+            <ul id="todo-list" class="todo-list">
+                <!-- Tasks will be added here dynamically -->
+            </ul>
+
+            <!-- Stats and Actions -->
+            <div class="todo-stats">
+                <span id="task-count"><span id="active-count">0</span> items left</span>
+                <button id="clear-completed" class="clear-btn">
+                    <i class="fas fa-trash-alt"></i> Clear Completed
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
